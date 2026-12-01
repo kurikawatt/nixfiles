@@ -12,7 +12,7 @@
   ];
 
   # to auto unlock luks part
-  boot.initrd.systemd.enable = true;
+  boot.initrd.systemd.tpm2.enable = true;
 
   hardware.enableRedistributableFirmware = true;
 
@@ -35,7 +35,7 @@
   
   me.services = {
     sync.enable = true;
-    ollama.enable = true;
+    #ollama.enable = true;
     podman.enable = true;
     tailscale.enable = true;
   };

@@ -7,7 +7,7 @@
 let
   inherit (config.me) services;
 in
-lib.mkIf services.podman.enable {
+lib.mkIf (false && services.podman.enable) {
 
   # Common things for containers
   virtualisation.containers = {
