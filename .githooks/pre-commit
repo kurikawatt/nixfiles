@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+# some checks
+git diff --cached --check
+deadnix --fail .
+statix fix .
+statix check .
+
+# format
+alejandra --exclude ./.tack/default.nix . &> /dev/null
