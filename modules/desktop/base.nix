@@ -94,6 +94,8 @@ lib.mkIf config.me.host.isDesktop {
     wl-clipboard
     wl-clip-persist
 
+    vscodium
+
     deezer-enhanced
     mpv
     ppsspp
