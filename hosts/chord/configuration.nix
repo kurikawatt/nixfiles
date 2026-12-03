@@ -24,7 +24,6 @@
     prowlarr = {
       enable = true;
     };
-    incus.enable = true;
   };
 
   hardware.graphics.enable = true;
@@ -37,7 +36,7 @@
     powerManagement.enable = false;
     powerManagement.finegrained = false;
     open = false; # for GTX 1060
-    nvidiaSettings = true; # nvidia-settings
+    nvidiaSettings = false; # nvidia-settings
     package = config.boot.kernelPackages.nvidiaPackages.legacy_470;
   };
 

@@ -63,8 +63,4 @@ in
   options.me.services.podman = {
     enable = mkEnableOption "Enable Podman + Docker compat.";
   };
-
-  options.me.services.incus = {
-    enable = mkEnableOption "Enable Incus";
-  };
 }
