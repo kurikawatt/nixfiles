@@ -4,17 +4,15 @@
   lib,
   ...
 }:
-lib.mkIf (config.me.host.isDesktop) {
+lib.mkIf config.me.host.isDesktop {
   programs.obs-studio = {
     enable = true;
 
     enableVirtualCamera = true;
 
-    package = (
-      pkgs.obs-studio.override {
-        cudaSupport = config.me.host.gpuType == "nvidia";
-      }
-    );
+    package = pkgs.obs-studio.override {
+      cudaSupport = config.me.host.gpuType == "nvidia";
+    };
 
     plugins = with pkgs.obs-studio-plugins;
       [

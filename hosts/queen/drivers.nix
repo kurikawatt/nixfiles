@@ -13,7 +13,7 @@ in {
     powerManagement.enable = false;
     powerManagement.finegrained = false;
     open = true;
-    branch = branch;
+    inherit branch;
     package = nvidiaPackages.${config.hardware.nvidia.branch};
     nvidiaSettings = true; # nvidia-settings
   };

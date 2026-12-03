@@ -2,7 +2,7 @@
   inherit (config.me.host) autoUpgrade;
 in {
   system.autoUpgrade = {
-    enable = autoUpgrade.enable;
+    inherit (autoUpgrade) enable;
     dates = autoUpgrade.time;
     allowReboot = true;
     rebootWindow = {

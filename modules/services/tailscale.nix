@@ -5,10 +5,10 @@
 }: let
   inherit (config.me.services) tailscale;
 in
-  lib.mkIf (tailscale.enable) {
+  lib.mkIf tailscale.enable {
     services.tailscale = {
       enable = true;
-      interfaceName = tailscale.interfaceName;
+      inherit (tailscale) interfaceName;
     };
 
     networking.firewall.interfaces."ts0".allowedTCPPorts = [

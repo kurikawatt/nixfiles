@@ -5,7 +5,7 @@
 }: let
   inherit (config.me) home;
 in
-  lib.mkIf (config.me.services.restic.enable) {
+  lib.mkIf config.me.services.restic.enable {
     sops.secrets."restic/password" = {};
 
     services.restic.backups."syncthing-monolith" = {

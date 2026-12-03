@@ -6,7 +6,7 @@
   inherit (config.me) colors fonts;
   inherit (config.networking) hostName;
 in
-  lib.mkIf (config.me.host.isDesktop) {
+  lib.mkIf config.me.host.isDesktop {
     programs.mango = {
       enable = true;
 
