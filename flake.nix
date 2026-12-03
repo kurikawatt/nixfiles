@@ -1,7 +1,7 @@
 {
   description = "NixOS Kurikawa's Configuration";
 
-  outputs = {self, ...} @ args: let
+  outputs = {...} @ args: let
     inputs = (import ./.tack) { overrides = args.tackOverrides or {}; };
 
     mkHost = name:

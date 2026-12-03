@@ -9,6 +9,7 @@ lib.mkIf config.me.host.thatComputerIsForSchool {
     # required to use the nix-ide ext.
     pkgs.nil
     pkgs.alejandra
+    pkgs.deadnix
 
     (pkgs.vscode-with-extensions.override {
       vscode = pkgs.vscodium;
