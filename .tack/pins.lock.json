@@ -1,0 +1,90 @@
+{
+  "disko": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "disko",
+    "rev": "de5708739256238fb912c62f03988815db89ec9a",
+    "narHash": "sha256-CNzzBsRhq7gg4BMBuTDObiWDH/rFYHEuDRVOwCcwXw4=",
+    "lastModified": 1768920986
+  },
+  "home-manager": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "home-manager",
+    "rev": "8427ce843886296bcba163ed3c6ed4368a676362",
+    "narHash": "sha256-x/SIRUpSU0EhjeubHPUexVVUCHiPXn2sgLF+W106x8M=",
+    "lastModified": 1796054176
+  },
+  "magla": {
+    "type": "git",
+    "url": "https://codeberg.org/kurikawa/magla",
+    "ref": "HEAD",
+    "rev": "0fc2e8a23dde4e9aa37ae35c0a7fdd4271f2ea06",
+    "narHash": "sha256-bIPO9Im0RB5ew9YZwONOiAff5/8NUfdsWwP7/PX4bPo=",
+    "lastModified": 1789646038
+  },
+  "mangowm": {
+    "type": "github",
+    "owner": "mangowm",
+    "repo": "mango",
+    "rev": "7489df105e834e80b5a58d3bb90b86ac39d0236d",
+    "narHash": "sha256-GQWfHsnirP4n8zxer7shXqH7TLmS8Qw9mkO71gCFxTE=",
+    "lastModified": 1796203048
+  },
+  "nixos-hardware": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixos-hardware",
+    "rev": "274a526859231d19c0de183ffb3b97857461b6c8",
+    "narHash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo=",
+    "lastModified": 1796139414
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "nixos",
+    "repo": "nixpkgs",
+    "rev": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
+    "narHash": "sha256-G8xrdE/SekvMGFcFUBT6yRhWtfuewfq9tCb70HiSy3k=",
+    "lastModified": 1796208495
+  },
+  "nixpkgs-unstable": {
+    "type": "github",
+    "owner": "nixos",
+    "repo": "nixpkgs",
+    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+    "lastModified": 1796087880
+  },
+  "noctalia": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "noctalia",
+    "rev": "8edd53891a96a290d8ee4a0fc0e9ae610477ccf2",
+    "narHash": "sha256-AgWh533n5pJnoT09xe73wKRWcVpMvsR3vMveDh0NvDQ=",
+    "lastModified": 1796308885
+  },
+  "noctalia-greeter": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "noctalia-greeter",
+    "rev": "ed365d282a78d0950c5fde55b716a6897db9e2ca",
+    "narHash": "sha256-5uMVZBqk380slyIprYIV0Vaz/nnMdDYE+uXCzc7lmxM=",
+    "lastModified": 1796207535
+  },
+  "sops-nix": {
+    "type": "github",
+    "owner": "Mic92",
+    "repo": "sops-nix",
+    "rev": "d797e27c9d03344ffafabb8552549441517b04df",
+    "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
+    "lastModified": 1796303628
+  },
+  "zen-browser": {
+    "type": "github",
+    "owner": "youwen5",
+    "repo": "zen-browser-flake",
+    "rev": "d977f6f84ea96047a42ec6d9371725b401dfe856",
+    "narHash": "sha256-6UScNUdrmCbWPHxJwKEn1/WqkbwHlRTWxAjHaEs4EnY=",
+    "lastModified": 1796050398
+  }
+}

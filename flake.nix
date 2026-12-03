@@ -1,6 +1,6 @@
 {
   description = "NixOS Kurikawa's Configuration";
-
+/*
   inputs = {
 
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
@@ -48,9 +48,11 @@
     };
 
   };
-
-  outputs = { self, sops-nix, disko, mangowm, nixos-hardware, ... }@inputs:
+*/
+  outputs = { self, ... }@args:
     let
+      inputs = (import ./.tack) { overrides = args.tackOverrides or {}; };
+
       mkHost =
         name:
         inputs.nixpkgs.lib.nixosSystem rec {
@@ -58,8 +60,8 @@
             inherit inputs;
           };
           modules = [
-            sops-nix.nixosModules.sops
-            disko.nixosModules.disko
+            inputs.sops-nix.nixosModules.sops
+            inputs.disko.nixosModules.disko
             inputs.noctalia-greeter.nixosModules.default
             inputs.home-manager.nixosModules.home-manager
 
@@ -111,7 +113,7 @@
               inherit inputs;
             };
             modules = [
-              disko.nixosModules.disko
+              inputs.disko.nixosModules.disko
               ./iso.nix
             ];
           };
