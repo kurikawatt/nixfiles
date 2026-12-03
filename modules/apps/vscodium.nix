@@ -10,6 +10,7 @@ lib.mkIf config.me.host.thatComputerIsForSchool {
     pkgs.nil
     pkgs.alejandra
     pkgs.deadnix
+    pkgs.statix
 
     (pkgs.vscode-with-extensions.override {
       vscode = pkgs.vscodium;
