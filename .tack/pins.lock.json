@@ -27,9 +27,9 @@
     "type": "github",
     "owner": "mangowm",
     "repo": "mango",
-    "rev": "7489df105e834e80b5a58d3bb90b86ac39d0236d",
-    "narHash": "sha256-GQWfHsnirP4n8zxer7shXqH7TLmS8Qw9mkO71gCFxTE=",
-    "lastModified": 1796203048
+    "rev": "cd31d29523f4490ba438ea7a3a88cd883598bf24",
+    "narHash": "sha256-2/U0g4Dbns36SQEbYo+4taKl3TDeOSMKbyu1UOC9EJY=",
+    "lastModified": 1796315645
   },
   "nixos-hardware": {
     "type": "github",
@@ -46,14 +46,6 @@
     "rev": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
     "narHash": "sha256-G8xrdE/SekvMGFcFUBT6yRhWtfuewfq9tCb70HiSy3k=",
     "lastModified": 1796208495
-  },
-  "nixpkgs-unstable": {
-    "type": "github",
-    "owner": "nixos",
-    "repo": "nixpkgs",
-    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-    "lastModified": 1796087880
   },
   "noctalia": {
     "type": "github",
