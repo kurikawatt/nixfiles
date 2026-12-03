@@ -10,59 +10,33 @@ nixpkgs = "nixpkgs"
 
 [inputs]
 
+[inputs.nixpkgs]
+url = "github:nixos/nixpkgs/nixos-26.11"
+
 [inputs.disko]
 url = "github:nix-community/disko/latest"
-
-[inputs.disko.follows]
-nixpkgs = "nixpkgs"
 
 [inputs.home-manager]
 url = "github:nix-community/home-manager/release-26.05"
 
-[inputs.home-manager.follows]
-nixpkgs = "nixpkgs"
-
 [inputs.magla]
 url = "git+https://codeberg.org/kurikawa/magla"
-
-[inputs.magla.follows]
-nixpkgs = "nixpkgs"
 
 [inputs.mangowm]
 url = "github:mangowm/mango"
 
-[inputs.mangowm.follows]
-nixpkgs = "nixpkgs"
-
 [inputs.nixos-hardware]
 url = "github:NixOS/nixos-hardware/master"
-
-[inputs.nixpkgs]
-url = "github:nixos/nixpkgs/nixos-26.11"
-
-[inputs.nixpkgs-unstable]
-url = "github:nixos/nixpkgs/nixos-unstable"
 
 [inputs.noctalia]
 url = "github:noctalia-dev/noctalia"
 
-[inputs.noctalia.follows]
-nixpkgs = "nixpkgs"
-
 [inputs.noctalia-greeter]
 url = "github:noctalia-dev/noctalia-greeter"
-
-[inputs.noctalia-greeter.follows]
-nixpkgs = "nixpkgs"
 
 [inputs.sops-nix]
 url = "github:Mic92/sops-nix"
 
-[inputs.sops-nix.follows]
-nixpkgs = "nixpkgs"
-
 [inputs.zen-browser]
 url = "github:youwen5/zen-browser-flake"
 
-[inputs.zen-browser.follows]
-nixpkgs = "nixpkgs"
