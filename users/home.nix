@@ -47,10 +47,6 @@ in {
 
   # --- Usefull tools ---
   programs = {
-    ssh = {
-      enable = true;
-    };
-
     gpg.enable = true;
   };
 
