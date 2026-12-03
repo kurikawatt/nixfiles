@@ -115,6 +115,10 @@ in {
 
   programs.dconf.enable = true;
 
+  programs = {
+    git.enable = true;
+  };
+
   virtualisation.vmVariant = {
     virtualisation.memorySize = 8192; # 8 Gb of RAM.
     virtualisation.diskSize = 16 * 1024; # 16Gb Disk

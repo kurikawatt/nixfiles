@@ -40,3 +40,6 @@ url = "github:Mic92/sops-nix"
 [inputs.zen-browser]
 url = "github:youwen5/zen-browser-flake"
 
+[inputs.hjem]
+url = "github:feel-co/hjem"
+

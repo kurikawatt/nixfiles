@@ -52,23 +52,6 @@ in {
     };
 
     gpg.enable = true;
-
-    git = {
-      enable = true;
-      settings.user = {
-        name = "François \"Kurikawa\" Odin";
-        email = "francois@kurikawa.fr";
-      };
-      signing = {
-        key = "B82830341F5577C0";
-        signByDefault = true;
-        format = "openpgp";
-      };
-      settings.alias = {
-        cm = "commit";
-        st = "status";
-      };
-    };
   };
 
   services.gpg-agent = {

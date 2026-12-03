@@ -23,6 +23,38 @@
         hashedPasswordFile = config.sops.secrets."${config.me.user}/password".path;
         openssh.authorizedKeys.keys = config.me.authorizedSSHKeys;
       };
+
+      hjem.users."${config.me.user}" = {
+        enable = true;
+        files = {
+          ".config/git/config".text = ''
+            [user]
+              name = François \"Kurikawa\" Odin
+              email = francois@kurikawa.fr
+              signingKey = "B82830341F5577C0"
+
+            [gpg]
+              format = openpgp
+
+            [gpg "openpgp"]
+              program = ${pkgs.gnupg}/bin/gpg
+
+            [tag]
+              gpgSing = true
+
+            [init]
+              defaultBranch = main
+
+            [code]
+              editor = nvim
+
+            [alias]
+              cm = commit
+              st = status
+              d = diff
+          '';
+        };
+      };
     }
 
     (lib.mkIf config.me.enableHomeManager {

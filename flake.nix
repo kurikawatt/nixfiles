@@ -13,6 +13,7 @@
           inputs.sops-nix.nixosModules.sops
           inputs.disko.nixosModules.disko
           inputs.noctalia-greeter.nixosModules.default
+          inputs.hjem.nixosModules.default
           inputs.home-manager.nixosModules.home-manager
 
           ./wrappers/mango.nix
