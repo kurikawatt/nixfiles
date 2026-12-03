@@ -1,10 +1,9 @@
-{ pkgs, 
-  config,
-  lib, 
-  inputs,
-  ...
-}:
 {
+  pkgs,
+  config,
+  lib,
+  ...
+}: {
   config = lib.mkMerge [
     {
       users.mutableUsers = false;
@@ -27,12 +26,12 @@
     }
 
     (lib.mkIf config.me.enableHomeManager {
-        # Home manager 
-        home-manager = {
-          useGlobalPkgs = true;
-          useUserPackages = true;
-          users."${config.me.user}" = ./home.nix;
-        };
+      # Home manager
+      home-manager = {
+        useGlobalPkgs = true;
+        useUserPackages = true;
+        users."${config.me.user}" = ./home.nix;
+      };
     })
   ];
 }

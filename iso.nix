@@ -1,11 +1,9 @@
 {
-  config,
   inputs,
   pkgs,
   modulesPath,
   ...
-}:
-{
+}: {
   imports = [
     ./settings/me.nix
 
@@ -41,5 +39,5 @@
 
   services.udisks2.enable = true;
 
-  isoImage.contents = [ ];
+  isoImage.contents = [];
 }

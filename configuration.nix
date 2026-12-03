@@ -1,27 +1,24 @@
-{ 
+{
   inputs,
   config,
   lib,
   pkgs,
   ...
-}:
-let
-  import-tree =
-    path:
-    let
-      inherit (inputs.nixpkgs.lib) fileset hasInfix;
-      nixFiles = fileset.toList (fileset.fileFilter (f: f.hasExt "nix") path);
-    in
+}: let
+  import-tree = path: let
+    inherit (inputs.nixpkgs.lib) fileset hasInfix;
+    nixFiles = fileset.toList (fileset.fileFilter (f: f.hasExt "nix") path);
+  in
     builtins.filter (p: !(hasInfix "/_" (toString p))) nixFiles;
 
-    inherit (config.me) host;
-in
-{
-  imports = [
-    ./users/default.nix
-  ]
-  ++ (import-tree ./modules)
-  ++ (import-tree ./settings);
+  inherit (config.me) host;
+in {
+  imports =
+    [
+      ./users/default.nix
+    ]
+    ++ (import-tree ./modules)
+    ++ (import-tree ./settings);
 
   # Me
   me = {
@@ -40,8 +37,10 @@ in
 
   # Kernel
   # Hosts with NVIDIA GPU must not use latest
-  boot.kernelPackages = if host.gpuType == "nvidia" then pkgs.linuxPackages
-                        else pkgs.linuxPackages_latest;
+  boot.kernelPackages =
+    if host.gpuType == "nvidia"
+    then pkgs.linuxPackages
+    else pkgs.linuxPackages_latest;
 
   # Firmware updates
   services.fwupd.enable = true;
@@ -81,7 +80,7 @@ in
     age
     neovim
     inputs.magla.packages.${pkgs.stdenv.hostPlatform.system}.default
-  ];  
+  ];
 
   # Sops
   sops.defaultSopsFile = ./secrets/secrets.json;
@@ -117,7 +116,6 @@ in
   programs.dconf.enable = true;
 
   virtualisation.vmVariant = {
-
     virtualisation.memorySize = 8192; # 8 Gb of RAM.
     virtualisation.diskSize = 16 * 1024; # 16Gb Disk
 

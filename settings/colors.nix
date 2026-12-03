@@ -1,13 +1,6 @@
-{
-  config,
-  lib,
-  ...
-}:
-let
+{lib, ...}: let
   inherit (lib) mkOption types;
-in
-{
-
+in {
   options.me.fonts = {
     name = mkOption {
       type = types.str;
@@ -16,10 +9,11 @@ in
     };
   };
 
-  /* Default values are inspired by Tokyo Night colors palette */
+  /*
+  Default values are inspired by Tokyo Night colors palette
+  */
 
   options.me.colors = {
-
     foreground = mkOption {
       type = types.str;
       default = "c0caf5";
@@ -70,7 +64,5 @@ in
       ];
       description = "Dimmed colors";
     };
-
   };
-
 }

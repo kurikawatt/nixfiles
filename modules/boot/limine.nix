@@ -4,7 +4,6 @@
   ...
 }:
 lib.mkIf (config.me.host.bootloader == "limine") {
-  
   boot.loader.limine = {
     enable = true;
     enableEditor = false;

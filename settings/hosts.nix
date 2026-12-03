@@ -1,14 +1,7 @@
-{
-  config,
-  lib,
-  ...
-}:
-let
+{lib, ...}: let
   inherit (lib) mkOption types;
-in
-{
+in {
   options.me.host = {
-
     isLaptop = mkOption {
       type = types.bool;
       default = false;
@@ -22,9 +15,9 @@ in
     };
 
     isDesktop = mkOption {
-        type = types.bool;
-        default = false;
-        description = "";
+      type = types.bool;
+      default = false;
+      description = "";
     };
 
     autoUpgrade = {
@@ -103,7 +96,6 @@ in
     };
 
     security = {
-
       secureboot = mkOption {
         type = types.bool;
         default = false;
@@ -121,14 +113,12 @@ in
         default = false;
         description = "Host support of fingerprint auth";
       };
-
     };
 
     specificPackages = mkOption {
       type = types.listOf types.package;
-      default = [ ];
+      default = [];
       description = "Host specific packages";
     };
-
   };
 }

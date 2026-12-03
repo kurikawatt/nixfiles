@@ -1,11 +1,4 @@
-{
-  config,
-  lib,
-  pkgs,
-  inputs,
-  ...
-}:
-{
+{lib, ...}: {
   imports = [
     ./disko.nix
   ];

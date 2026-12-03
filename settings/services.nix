@@ -1,12 +1,6 @@
-{
-  config,
-  lib,
-  ...
-}:
-let
+{lib, ...}: let
   inherit (lib) mkOption mkEnableOption types;
-in
-{
+in {
   options.me.services.global = {
     domain = mkOption {
       type = types.str;

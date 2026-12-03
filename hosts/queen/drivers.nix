@@ -1,19 +1,12 @@
-{
-  config,
-  lib,
-  pkgs,
-  ...
-}:
-let
+{config, ...}: let
   inherit (config.boot.kernelPackages) nvidiaPackages;
   branch = "production";
-in 
-{
+in {
   hardware.graphics = {
     enable = true;
   };
 
-  services.xserver.videoDrivers = ["nvidia"];
+  services.xserver.videoDrivers = [ "nvidia" ];
 
   hardware.nvidia = {
     modesetting.enable = true; # required

@@ -1,6 +1,3 @@
-{
-  ...
-}:
-{
+{...}: {
   programs.tack.enable = true;
 }

@@ -12,7 +12,7 @@ lib.mkIf config.me.host.enablePlymouth {
       (adi1090x-plymouth-themes.override {
         selected_themes = [ "rings" ];
       })
-    ]; 
+    ];
   };
   boot.consoleLogLevel = 3;
   boot.initrd.verbose = false;

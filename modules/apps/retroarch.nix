@@ -5,7 +5,6 @@
   ...
 }:
 lib.mkIf config.me.apps.retro.retroarch.enable {
-
   environment.systemPackages = [
     (pkgs.retroarch.withCores (cores: [
       cores.mgba # GBA
@@ -15,5 +14,4 @@ lib.mkIf config.me.apps.retro.retroarch.enable {
       cores.dolphin # Wii & GameCube
     ]))
   ];
-
 }

@@ -1,8 +1,4 @@
-{
-  pkgs,
-  ...
-}:
-{
+{pkgs, ...}: {
   services.pipewire = {
     enable = true;
     alsa.enable = true;
@@ -12,6 +8,6 @@
   };
 
   environment.systemPackages = with pkgs; [
-    pulseaudio # provide pactl 
+    pulseaudio # provide pactl
   ];
 }

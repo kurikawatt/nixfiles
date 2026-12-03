@@ -2,13 +2,10 @@
   config,
   lib,
   ...
-}:
-let
+}: let
   inherit (lib) mkOption mkEnableOption types;
-in
-{
+in {
   options.me = {
-
     user = mkOption {
       type = types.str;
       default = "user";
@@ -40,8 +37,5 @@ in
       default = [];
       description = "Authorized SSH Key for this user";
     };
-
   };
-
 }
-

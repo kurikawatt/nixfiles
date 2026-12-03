@@ -1,15 +1,10 @@
-{ config
-, osConfig
-, lib
-, pkgs
-, inputs
-, ...
-}:
-let
-  inherit (osConfig) me;
-  inherit (osConfig.me) fonts colors;
-in
 {
+  osConfig,
+  pkgs,
+  ...
+}: let
+  inherit (osConfig) me;
+in {
   home.stateVersion = "26.05";
 
   home.file = {
@@ -34,7 +29,7 @@ in
         SCREENSHOTS = "${me.home}/Screenshots";
       };
     };
-  };  
+  };
 
   gtk = {
     enable = true;
@@ -61,7 +56,6 @@ in
     git = {
       enable = true;
       settings.user = {
-
         name = "François \"Kurikawa\" Odin";
         email = "francois@kurikawa.fr";
       };

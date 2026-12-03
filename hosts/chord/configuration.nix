@@ -1,11 +1,8 @@
 {
   config,
   lib,
-  pkgs,
-  inputs,
   ...
-}:
-{
+}: {
   imports = [
     ./disko.nix
   ];
@@ -60,7 +57,7 @@
         vc1 = true;
         vp8 = true;
         vp9 = true;
-        
+
         hevc10bit = false;
         hevcRExt10bit = false;
         hevcRExt12bit = false;

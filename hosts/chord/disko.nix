@@ -29,7 +29,8 @@
           };
         };
       };
-      chiyome = { # Wind's Persona
+      chiyome = {
+        # Wind's Persona
         type = "disk";
         device = "/dev/sdb";
         content = {
@@ -46,7 +47,8 @@
           };
         };
       };
-      calliope = { # Chord's Persona
+      calliope = {
+        # Chord's Persona
         type = "disk";
         device = "/dev/sdc";
         content = {
@@ -63,7 +65,8 @@
           };
         };
       };
-      euterpe = { # Ange's Persona
+      euterpe = {
+        # Ange's Persona
         type = "disk";
         device = "/dev/sdd";
         content = {

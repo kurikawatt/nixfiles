@@ -1,13 +1,6 @@
-{
-  config,
-  lib,
-  ...
-}:
-let
+{config, ...}: let
   inherit (config.me.host) autoUpgrade;
-in
-{
-  
+in {
   system.autoUpgrade = {
     enable = autoUpgrade.enable;
     dates = autoUpgrade.time;
@@ -18,5 +11,4 @@ in
     };
     runGarbageCollection = true;
   };
-
 }

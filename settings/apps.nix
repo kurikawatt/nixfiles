@@ -1,19 +1,9 @@
-{
-  config,
-  lib,
-  ...
-}:
-let
-  inherit (lib) mkOption mkEnableOption types;
-in
-{
+{lib, ...}: let
+  inherit (lib) mkEnableOption;
+in {
   options.me.apps = {
-
     retro.retroarch = {
       enable = mkEnableOption "";
     };
-
   };
-
 }
-

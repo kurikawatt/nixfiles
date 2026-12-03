@@ -2,13 +2,12 @@
   pkgs,
   config,
   ...
-}:
-let
+}: let
   inherit (config) me;
-in
-{
+in {
   boot.initrd.availableKernelModules =
-    if me.host.security.tpm2 then [ "tpm_tis" "tpm_crb" "tpm_tis_core" ]
+    if me.host.security.tpm2
+    then [ "tpm_tis" "tpm_crb" "tpm_tis_core" ]
     else [];
 
   security.rtkit.enable = true;
@@ -32,9 +31,18 @@ in
     tctiEnvironment.enable = me.host.security.tpm2;
   };
 
-  environment.systemPackages = with pkgs; [
-    clamav
-  ]
-  ++ (if me.host.security.secureboot then [ sbctl ] else [])
-  ++ (if me.host.security.tpm2 then [ tpm2-tools ] else []); 
+  environment.systemPackages = with pkgs;
+    [
+      clamav
+    ]
+    ++ (
+      if me.host.security.secureboot
+      then [ sbctl ]
+      else []
+    )
+    ++ (
+      if me.host.security.tpm2
+      then [ tpm2-tools ]
+      else []
+    );
 }

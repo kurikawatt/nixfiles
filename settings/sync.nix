@@ -2,8 +2,7 @@
   config,
   lib,
   ...
-}:
-let
+}: let
   inherit (lib) mkOption types;
 
   device = {
@@ -35,18 +34,15 @@ let
       };
       devices = mkOption {
         type = types.listOf types.str;
-        default = [ ];
+        default = [];
         description = "Sync folder across these devices";
       };
     };
   };
 
   syncDevices = lib.mapAttrsToList (_: device: device.name) config.me.services.sync.devices;
-in
-{
-
+in {
   options.me.services.sync = {
-    
     enable = mkOption {
       type = types.bool;
       default = false;
