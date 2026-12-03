@@ -56,5 +56,4 @@ in {
   };
 
   # --- Services --
-  services.udiskie.enable = true;
 }
