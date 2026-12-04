@@ -114,7 +114,19 @@ in {
     enableBashIntegration = true;
   };
 
-  programs.dconf.enable = true;
+  programs.dconf = {
+    enable = true;
+    profiles.user.databases = [
+      {
+        settings = {
+          "org/gnome/desktop/interface" = {
+            color-scheme = "prefer-dark";
+            gtk-theme = "Adwaita-dark";
+          };
+        };
+      }
+    ];
+  };
 
   programs = {
     git.enable = true;
