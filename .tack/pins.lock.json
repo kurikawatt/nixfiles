@@ -15,14 +15,6 @@
     "narHash": "sha256-3baDGAqh9WHnXmWUvf/lAuwhY0+yIeNYvGhOcfUg7cw=",
     "lastModified": 1796127263
   },
-  "home-manager": {
-    "type": "github",
-    "owner": "nix-community",
-    "repo": "home-manager",
-    "rev": "8427ce843886296bcba163ed3c6ed4368a676362",
-    "narHash": "sha256-x/SIRUpSU0EhjeubHPUexVVUCHiPXn2sgLF+W106x8M=",
-    "lastModified": 1796054176
-  },
   "magla": {
     "type": "git",
     "url": "https://codeberg.org/kurikawa/magla",

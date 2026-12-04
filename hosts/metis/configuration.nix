@@ -1,4 +1,4 @@
-{lib, ...}: {
+{...}: {
   imports = [
     ./disko.nix
   ];
@@ -7,8 +7,6 @@
   me.host.samba.mountMonolith = true;
 
   me.host.autoUpgrade.enable = true;
-
-  me.enableHomeManager = lib.mkForce false;
 
   me.services = {
     sync.enable = true;

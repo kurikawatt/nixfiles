@@ -27,6 +27,4 @@
       PermitRootLogin = "no";
     };
   };
-
-  me.enableHomeManager = false;
 }

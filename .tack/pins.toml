@@ -16,9 +16,6 @@ url = "github:nixos/nixpkgs/nixos-26.11"
 [inputs.disko]
 url = "github:nix-community/disko/latest"
 
-[inputs.home-manager]
-url = "github:nix-community/home-manager/release-26.05"
-
 [inputs.magla]
 url = "git+https://codeberg.org/kurikawa/magla"
 

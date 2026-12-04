@@ -1,8 +1,4 @@
-{
-  config,
-  lib,
-  ...
-}: {
+{config, ...}: {
   imports = [
     ./disko.nix
   ];
@@ -10,7 +6,6 @@
   me.host.bootloader = "systemd-boot";
 
   me.host.gpuType = "nvidia";
-  me.enableHomeManager = lib.mkForce false;
 
   me.host.samba.mountMonolith = true;
 

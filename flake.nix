@@ -5,7 +5,7 @@
     inputs = (import ./.tack) { overrides = args.tackOverrides or {}; };
 
     mkHost = name:
-      inputs.nixpkgs.lib.nixosSystem rec {
+      inputs.nixpkgs.lib.nixosSystem {
         specialArgs = {
           inherit inputs;
         };
@@ -14,7 +14,6 @@
           inputs.disko.nixosModules.disko
           inputs.noctalia-greeter.nixosModules.default
           inputs.hjem.nixosModules.default
-          inputs.home-manager.nixosModules.home-manager
 
           ./wrappers/mango.nix
 
@@ -22,10 +21,6 @@
           ./configuration.nix
           {
             networking.hostName = name;
-
-            home-manager = {
-              extraSpecialArgs = specialArgs;
-            };
 
             nixpkgs.config.allowUnfree = true;
           }

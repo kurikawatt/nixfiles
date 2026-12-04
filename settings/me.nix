@@ -3,7 +3,7 @@
   lib,
   ...
 }: let
-  inherit (lib) mkOption mkEnableOption types;
+  inherit (lib) mkOption types;
 in {
   options.me = {
     user = mkOption {
@@ -29,8 +29,6 @@ in {
       default = "${config.me.user}@${config.networking.hostName}";
       description = "User's public mail";
     };
-
-    enableHomeManager = mkEnableOption "Enable Home-Manager for this user";
 
     authorizedSSHKeys = mkOption {
       type = types.listOf types.str;
