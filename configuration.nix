@@ -79,6 +79,7 @@ in {
     age-plugin-tpm
     age
     neovim
+    gnupg
     inputs.magla.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
@@ -117,6 +118,10 @@ in {
 
   programs = {
     git.enable = true;
+    gnupg.agent = {
+      enable = true;
+      pinentryPackage = pkgs.pinentry-curses;
+    };
   };
 
   virtualisation.vmVariant = {
