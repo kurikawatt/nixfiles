@@ -26,7 +26,18 @@
 
       hjem.users."${config.me.user}" = {
         enable = true;
+        xdg.config.files = {
+          "yazi".source = ../dotfiles/yazi;
+          "noctalia".source = ../dotfiles/noctalia;
+          "user-dirs.dirs".text = ''
+            XDG_DESKTOP_DIR=${config.me.home}/Desktop
+            XDG_DOCUMENTS_DIR=${config.me.home}/Documents
+            XDG_DOWNLOAD_DIR=${config.me.home}/Downloads
+            XDG_PICTURES_DIR=${config.me.home}/Pictures
+          '';
+        };
         files = {
+          ".bashrc".source = ../dotfiles/.bashrc;
           ".config/git/config".text = ''
             [user]
               name = François \"Kurikawa\" Odin

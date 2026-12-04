@@ -1,35 +1,5 @@
-{
-  osConfig,
-  pkgs,
-  ...
-}: let
-  inherit (osConfig) me;
-in {
+{pkgs, ...}: {
   home.stateVersion = "26.05";
-
-  home.file = {
-    ".bashrc".source = ../dotfiles/.bashrc;
-    "scripts".source = ../scripts;
-  };
-
-  xdg = {
-    configFile = {
-      "swayosd".source = ../dotfiles/swayosd;
-      "yazi".source = ../dotfiles/yazi;
-      "noctalia".source = ../dotfiles/noctalia;
-    };
-
-    userDirs = {
-      enable = true;
-      createDirectories = true;
-      documents = "${me.home}/Documents";
-      pictures = "${me.home}/Pictures";
-      download = "${me.home}/Downloads";
-      extraConfig = {
-        SCREENSHOTS = "${me.home}/Screenshots";
-      };
-    };
-  };
 
   gtk = {
     enable = true;
