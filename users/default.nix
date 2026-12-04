@@ -51,7 +51,10 @@
           program = ${pkgs.gnupg}/bin/gpg
 
         [tag]
-          gpgSing = true
+          gpgsing = true
+
+        [commit]
+          gpgsign = true
 
         [init]
           defaultBranch = main
