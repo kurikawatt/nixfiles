@@ -6,5 +6,6 @@
 
     cascadia-code
     mononoki
+    roboto
   ];
 }
