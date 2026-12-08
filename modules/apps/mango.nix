@@ -92,7 +92,7 @@ in
             "super, t, spawn, footclient"
             "super, r, spawn, noctalia msg panel-toggle launcher"
             "super, z, spawn, zen"
-            "super, e, spawn, footclient -e 'yazi'"
+            "super, e, spawn, luciole"
           ]
           # Volume, Player & Brightness control
           ++ [

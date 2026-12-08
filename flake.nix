@@ -14,6 +14,7 @@
           inputs.disko.nixosModules.disko
           inputs.noctalia-greeter.nixosModules.default
           inputs.hjem.nixosModules.default
+          inputs.luciole.nixosModules.default
 
           ./wrappers/mango.nix
 

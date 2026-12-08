@@ -15,6 +15,14 @@
     "narHash": "sha256-3baDGAqh9WHnXmWUvf/lAuwhY0+yIeNYvGhOcfUg7cw=",
     "lastModified": 1796127263
   },
+  "luciole": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "luciole",
+    "rev": "bbf021072a3b93e37920ced23ad803e14bd1b83a",
+    "narHash": "sha256-6wWOdDKSb/p4CvvgJGkz+L0sKGV30IFB4TWnQ8MMbdM=",
+    "lastModified": 1796732153
+  },
   "magla": {
     "type": "git",
     "url": "https://codeberg.org/kurikawa/magla",
@@ -51,9 +59,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "8edd53891a96a290d8ee4a0fc0e9ae610477ccf2",
-    "narHash": "sha256-AgWh533n5pJnoT09xe73wKRWcVpMvsR3vMveDh0NvDQ=",
-    "lastModified": 1796308885
+    "rev": "e72ec4ffa8ca1cab3248e1411618bb060c17fa05",
+    "narHash": "sha256-/ct05fxMFKeDiIVvcl2Wg94jZAEiO9+4bO98PG7JiV4=",
+    "lastModified": 1796733726
   },
   "noctalia-greeter": {
     "type": "github",

@@ -8,6 +8,7 @@
   inherit (config.me) fonts;
 in
   lib.mkIf config.me.host.isDesktop {
+
     programs.noctalia-greeter = {
       enable = true;
       settings = {
@@ -80,6 +81,10 @@ in
     nixpkgs.config.permittedInsecurePackages = [
       "deezer-enhanced-1.5.1"
     ];
+
+
+    services.gvfs.enable = true;
+    programs.luciole.enable = true;
 
     environment.systemPackages = with pkgs; [
       yazi
